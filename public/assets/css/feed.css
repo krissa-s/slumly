@@ -1,0 +1,231 @@
+.feed-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    max-width: 800px;
+    background: transparent;
+    margin-left: 300px;
+}
+
+.header {
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+    border-bottom: 1px solid var(--border-color);
+    width: 600px;
+    margin: 0 auto;
+}
+
+.header h2 {
+    font-family: 'Nanum Pen Script', cursive;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.composer {
+    padding: 16px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    gap: 12px;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--border-color);
+    flex-shrink: 0;
+}
+
+.composer-input {
+    flex: 1;
+}
+
+.composer-input textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    resize: none;
+    background: transparent;
+    padding-top: 8px;
+}
+
+.composer-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+}
+
+.feed-posts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.post {
+    position: relative;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid var(--border-color);
+    width: 600px;
+}
+
+.post img {
+    width: 100%;
+    height: auto;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    width: 600px;
+}
+
+.username {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.post-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    width: 100%;
+    color: var(--gray-text);
+    margin-top: 15px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 10px;
+}
+
+.btn-action {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--gray-text);
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    padding: 8px 12px;
+    border-radius: 9999px;
+    outline: none;
+}
+
+.btn-action svg {
+    display: block;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-action:active {
+    transform: scale(0.95);
+}
+
+.btn-action.heart:hover {
+    color: #f91880;
+    background-color: rgba(249, 24, 128, 0.1);
+}
+
+.btn-action.heart:hover svg {
+    fill: rgba(249, 24, 128, 0.1);
+}
+
+.btn-action.comment:hover {
+    color: var(--primary-color);
+    background-color: rgba(150, 119, 206, 0.1);
+}
+
+.btn-action.comment:hover svg {
+    fill: rgba(150, 119, 206, 0.1);
+}
+
+.post-action {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+/* Widgets */
+.widgets {
+    flex: 1;
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.widget-card {
+    background-color: rgba(247, 249, 249, 0.8);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+.widget-card h3 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.trend-item {
+    padding: 12px 0;
+}
+
+.trend-category {
+    font-size: 13px;
+    color: var(--gray-text);
+}
+
+.trend-name {
+    font-weight: 700;
+    font-size: 15px;
+    margin: 2px 0;
+}
+
+.trend-count {
+    font-size: 13px;
+    color: var(--gray-text);
+}
+
+.post-text {
+    position: absolute;
+    top: 19%;
+    left: 8%;
+    right: 8%;
+    font-family: 'Nanum Pen Script', cursive;
+    font-size: 28px;
+    color: #333;
+    line-height: 1.2;
+    transform: rotate(-2deg);
+    pointer-events: none;
+    text-align: justify;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    line-clamp: 6;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+}
